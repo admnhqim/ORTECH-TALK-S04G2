@@ -1,6 +1,11 @@
 # ORTECH-TALK-S04G2
 ## Work Log
 
-| Member | Task / Contribution | Details | Status |
+## 📝 Work Log (GitHub)
+
+| Date | Member | Commit / Task Summary | Status |
 | :--- | :--- | :--- | :--- |
-| **Adam Nur Haqim** | Project Management, Visuals, Citations, Reflection & Formatting | Wrote "What is Project Management?", added delivery workflow diagram & caption, cited references, wrote personal reflection, logged work in GitHub, and standardized document font styles (max 3 styles). | Completed |
+| `[Date]` | Nurul Aliyyah Maisarah (Mai) | Added speaker's experience, photo with caption, reflection, and verified final page limit. | `[Pending / Completed]` |
+| `[Date]` | Beh Yi Chen | Added ORTECH overview, diagram with caption, reflection, and search methodology log. | `[Pending / Completed]` |
+| `[Date]` | Alya Faqihah | Added data engineering project steps, diagram with caption, reflection, prompt log, and compiled final reference list. | `[Pending / Completed]` |
+| 17 Dec 2026 | Adam Nur Haqim | Initialized repository `README.md`, logged group task breakdown, added Project Management section, diagram caption, personal reflection, and standardized font guide. | Completed |
