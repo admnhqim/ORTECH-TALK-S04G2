@@ -1,3 +1,4 @@
+# log_activity_2
 ### ASSIGNMENT 2 – INDUSTRY TALK 2: ORTECH
 **Group code:** S04-G2  
 **Log activity**
